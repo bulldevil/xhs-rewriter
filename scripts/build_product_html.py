@@ -581,7 +581,7 @@ def build_html(slug: str, fm: dict, body: dict) -> str:
 
     <div class="foot">
       <div class="tags">{esc(foot_tags)}</div>
-      <div class="link">— 👇👇👇 点击链接 👇👇👇 —</div>
+      <div class="link">— 👇👇👇 点击商品链接 👇👇👇 —</div>
     </div>
   </div>
   <div class="note">由 xhs-rewriter 产品库自动生成 · 产品卡 {esc(slug)} · 主题 {esc(theme_key)}</div>
