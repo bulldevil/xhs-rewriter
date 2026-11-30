@@ -1,8 +1,11 @@
 # 当前状态
 
-- 当前产品: 尼泊尔手绘鲜花挂历
-- 产品卡: products/nepal-handpainted-flower-calendar.md
-- 切换于: 2026-11-29（用户明确要求切回挂历卡，仿写飞书序号131-150）
+- 当前产品: 小狗可拆卸护耳飞行帽
+- 产品卡: products/puppy-detachable-ear-flight-hat.md
+- 切换于: 2026-11-30（用户提供完整产品价值点，要求生成产品卡，建档并切换）
+- 最近批次: 无（本轮仅建档+生成HTML产品卡，未做仿写）
+
+## 归档：尼泊尔手绘鲜花挂历（切换前当前产品，2026-11-29）
 - 最近批次: 20261129-01 rev1（20 条，序号131-150，output/nepal-handpainted-flower-calendar_20261129_批01.csv；**20 条全部已上传** tbl2L81SQMkmo2JH，均 --record-id 精确写入回查逐字一致、序号正确；首批16条＋rev1补传131/133/145/146；机械校验❌0⚠️4、违规词0、标题照搬0、Tag+落格40/40）
 - 更早: 20261127-02（1 条，序号10，output/yangyang-deyi-red-envelope_20261127_批02.csv；用户选封面图标题备选2条、无对标按卡自写30-50字内文；tblhaSXMp3ZutZTH --record-id reczz28eFjrcVvBT 精确写入 1/1、回查逐字一致；对标两列留空、未挂tag落格、标题含"我"系用户原文保留；❌0⚠️0）
 
