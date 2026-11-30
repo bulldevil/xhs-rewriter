@@ -26,6 +26,7 @@ description: 当用户要围绕当前产品高还原改写一条或多条小红�
 | 仿写主流水线 | `references/note-pipeline.md` | 笔记输入 → 双版本仿写 → 脚本校验 → 六列CSV |
 | 批次目录 | `output/batches.md` | 用一行摘要把批次、产品、条数、文件和状态对应起来；按需查对应行 |
 | 机械校验脚本 | `scripts/` | 20字上限、CSV结构和文本相似度提示；语义事实仍需按产品卡人工核对 |
+| 复盘教训 | `references/lessons.md` | 从批次日志提炼的高频事故与用户偏好（压缩版），按需查阅；溯源回 `output/batches.md` |
 | 产品卡 HTML | `scripts/build_product_html.py` + `references/product-card-html.md` | 产品卡 MD → 产品卡 HTML（与 md 同目录并排，按卡片颜色描述自动配色） |
 | 飞书上传 | `scripts/upload_feishu.py` + `state/feishu.md` | 仿写 CSV 一键回填飞书多维表格 |
 
@@ -91,5 +92,5 @@ xhs-rewriter/
 ├── state/current.md       # 当前产品指针
 ├── state/feishu.md        # 飞书上传目标（url/base_token/table_id）
 ├── products/              # 产品库（一产品一卡 md + 同名 html 产品卡 + _index.md + index.html）
-└── output/                # 产出区（CSV、批次日志、_tmp 中间产物）
+└── output/                # 产出区（CSV、批次日志索引、_tmp 中间产物、archive/ 归档原文）
 ```
