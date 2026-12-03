@@ -9,11 +9,11 @@ seo_keywords: [动物手绘台历, 2027台历, 手绘插画台历, 尼泊尔风�
 tags: ["#2027台历", "#动物手绘台历", "#手绘插画台历", "#治愈系台历", "#台历挂历两用", "#桌面氛围感好物", "#书桌装饰", "#办公桌布置", "#家居氛围感好物", "#平价台历"]
 audience: 治愈系小物爱好者、桌面布置控、家居软装爱好者、小众文艺风人群、学生党、上班族、动物插画爱好者
 price: 10r+
+feishu_url: https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblviLIAgSDPoHsX&view=vewrMHGGVT
 forbidden: []
 created: 2026-09-30
-updated: 2026-09-30
+updated: 2026-12-03
 ---
-
 # 动物手绘台历
 
 ## 一句话定位
@@ -100,8 +100,11 @@ updated: 2026-09-30
 
 无产品级补充（沿用全局严禁清单）。
 
-## 备注
+## 飞书表格
 
+https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblviLIAgSDPoHsX&view=vewrMHGGVT
+
+## 备注
 - 使用周期：27年整年12个月
 - 形态：台历＋挂历两用（可摆桌面 / 可挂墙面）
 - 内容：一页一幅动物插画，每月不同动物主题（鹦鹉、兔子、天鹅、小熊等）

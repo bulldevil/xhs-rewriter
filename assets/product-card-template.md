@@ -11,6 +11,8 @@ seo_keywords: []
 tags: []
 audience:
 price:
+# 本产品的飞书多维表格链接（上传脚本唯一目标来源；无则留空）
+feishu_url:
 forbidden: []
 created:
 updated:
@@ -35,6 +37,10 @@ updated:
 ### 其他固定话术
 
 无
+
+## 飞书表格
+
+（填本产品飞书多维表格链接；与 front matter 的 feishu_url 保持一致，无则留空）
 
 ## 注意事项与红线
 

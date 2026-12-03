@@ -9,11 +9,11 @@ seo_keywords: [犯困小企鹅, 软fufu, 治愈系, 圆滚滚, 条纹睡帽, 星
 tags: ["#毛绒抱枕", "#治愈系好物", "#企鹅抱枕", "#小众玩偶", "#软fufu", "#抱枕", "#靠枕", "#宿舍好物", "#工位好物", "#平价好物"]
 audience: 喜欢毛绒玩偶的女生、喜欢治愈系小物的人、软乎乎控、企鹅控、玩偶控、喜欢小众设计的人、宿舍党、打工人、喜欢给房间增加氛围感的人、喜欢给朋友挑小礼物的人
 price: 20r+（约29元）
+feishu_url: https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblDXBnR17fyygGE&view=vewrMHGGVT
 forbidden: []
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-12-03
 ---
-
 # 动物毛绒抱枕
 
 ## 一句话定位
@@ -115,8 +115,11 @@ updated: 2026-10-06
 
 无产品级补充（沿用全局严禁清单）。
 
-## 备注
+## 飞书表格
 
+https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblDXBnR17fyygGE&view=vewrMHGGVT
+
+## 备注
 - 固定关键词池：犯困小企鹅｜软fufu｜治愈系｜圆滚滚｜条纹睡帽｜星星蝴蝶结｜短毛绒｜柔软亲肤｜饱满填充｜贵价质感｜小众玩偶｜毛绒抱枕｜长条抱枕｜靠枕｜床头｜沙发｜工位｜车载｜午休｜追剧｜宿舍｜送闺蜜｜生日礼物｜提车礼物｜20r+｜一杯奶茶钱｜幸福感｜松弛感｜软萌｜氛围感
 - 后续标题优先级：犯困小企鹅/可爱造型 → 软fufu/治愈/贵价质感 → 床头/沙发/工位/车载 → 送闺蜜/生日/提车礼物 → 20r+/一杯奶茶钱
 - 两条重点测试线：①"20r+却像百元礼物"的价格质感反差；②"犯困小企鹅＋日常陪伴"的治愈情绪

@@ -9,11 +9,11 @@ seo_keywords: [尼泊尔挂历, 2027日历, 手绘鲜花挂历, 氛围感装饰�
 tags: ["#尼泊尔挂历", "#手绘日历", "#2027日历", "#装饰画", "#氛围感家居", "#治愈系", "#家居墙面装饰", "#小户型软装", "#平价好物", "#生活要有仪式感"]
 audience: 租房党/小户型人群、家居氛围感/软装爱好者、复古插画/手绘美学受众、送礼/闺蜜礼物需求者、学生党/平价好物控、生活仪式感追求者
 price: 9r / 9.8r包邮
+feishu_url: https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tbl2L81SQMkmo2JH&view=vewrMHGGVT
 forbidden: []
 created: 2026-09-27
-updated: 2026-09-27
+updated: 2026-12-03
 ---
-
 # 尼泊尔手绘鲜花挂历
 
 ## 一句话定位
@@ -88,8 +88,11 @@ updated: 2026-09-27
 
 无产品级补充（沿用全局严禁清单）。
 
-## 备注
+## 飞书表格
 
+https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tbl2L81SQMkmo2JH&view=vewrMHGGVT
+
+## 备注
 - 尺寸：14cm×70cm 细长款
 - 版本：2026年底—2027年12月 / 2027全年版
 - 材质：厚实宣纸/手工纸质感，独立封装

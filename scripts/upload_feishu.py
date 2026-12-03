@@ -3,8 +3,8 @@
 
 依赖本地官方飞书 CLI：`lark-cli`（@larksuite/cli）。
 上传逻辑：
-  1. 从 state/feishu.md 读取目标表格（url / base_token / table_id），
-     或用户本次用 --url 传入新地址（自动更新状态文件）。
+  1. 从目标产品卡 front matter 的 feishu_url 读取表格地址并实时解析坐标，
+     或用户本次用 --url 传入新地址（成功后回写该产品卡）。
   2. 检查目标表格是否包含 8 列：
      标题 / 正文 / 对标标题 / 标题1 / 标题2 / 对标正文 / 正文1 / 正文2。
   3. 逐行匹配（去空格后相等）：
@@ -19,8 +19,11 @@
 record_id 必须来自脚本本次实时拉取的 _tmp/_feishu_records.ndjson（或 --dry-run 打印），
 禁止复用旧快照或凭记忆硬编码（表格被人工改动后 record_id 会失效）。
 
+产品定位：优先 --product（产品名 / slug / 别名），否则从 CSV 文件名推断 slug；
+无法唯一定位时必须显式传 --product。飞书链接只存在产品卡里，没有全局状态文件。
+
 用法：
-  python scripts/upload_feishu.py <csv路径> [--url <飞书表格URL>] [--dry-run]
+  python scripts/upload_feishu.py <csv路径> [--product <产品名或slug>] [--url <飞书表格URL>] [--dry-run]
   python scripts/upload_feishu.py <csv路径> --record-id <rid1> --record-id <rid2> [--dry-run]
 
 退出码：
@@ -36,11 +39,12 @@ import re
 import shutil
 import subprocess
 import sys
+from datetime import date
 from pathlib import Path
 
 # —— 常量 ——
 SKILL_ROOT = Path(__file__).resolve().parent.parent
-STATE_FILE = SKILL_ROOT / "state" / "feishu.md"
+PRODUCTS_DIR = SKILL_ROOT / "products"
 
 # 飞书表格必须包含的 8 列（顺序无关）
 REQUIRED_COLUMNS = [
@@ -120,31 +124,103 @@ def strip_ws(s):
     return re.sub(r"\s+", "", s or "")
 
 
-# —— 状态文件 ——
-def read_state():
-    if not STATE_FILE.exists():
-        return {"url": None, "base_token": None, "table_id": None}
-    st = {}
-    for line in STATE_FILE.read_text(encoding="utf-8").splitlines():
-        m = re.match(r"-\s*(\S+)\s*:\s*(.*)$", line.strip())
-        if m:
-            st[m.group(1)] = m.group(2).strip()
-    return st
+# —— 产品卡（飞书链接的唯一来源） ——
+def parse_card_fm(text):
+    """解析产品卡简化 front matter（扁平键 + 行内 list），够本脚本用即可。"""
+    m = re.match(r"^---\s*\n(.*?)\n---\s*\n", text, re.S)
+    if not m:
+        return {}
+    fm = {}
+    for line in m.group(1).splitlines():
+        s = line.strip()
+        if not s or s.startswith("#") or ":" not in s:
+            continue
+        k, v = s.split(":", 1)
+        k, v = k.strip(), v.strip()
+        if v.startswith("[") and v.endswith("]"):
+            inner = v[1:-1].strip()
+            fm[k] = [x.strip().strip('"').strip("'") for x in inner.split(",") if x.strip()]
+        else:
+            fm[k] = v.strip('"').strip("'")
+    return fm
 
 
-def write_state(base_token, table_id, url):
-    lines = [
-        "# 飞书上传状态",
-        "",
-        "> 由 scripts/upload_feishu.py 维护。上传目标飞书多维表格的坐标。",
-        "> 更换上传目标：直接运行 `python scripts/upload_feishu.py <csv> --url <新URL>` 即可更新。",
-        "",
-        f"- url: {url}",
-        f"- base_token: {base_token}",
-        f"- table_id: {table_id}",
-        "",
-    ]
-    STATE_FILE.write_text("\n".join(lines), encoding="utf-8")
+def all_product_cards():
+    if not PRODUCTS_DIR.exists():
+        print(f"❌ 产品库目录不存在：{PRODUCTS_DIR}")
+        sys.exit(1)
+    return sorted(p for p in PRODUCTS_DIR.glob("*.md") if p.stem != "_index")
+
+
+def locate_product_card(spec, csv_path):
+    """返回 (产品卡路径, front matter)。优先 --product，否则从 CSV 文件名推断。"""
+    entries = [(p, parse_card_fm(p.read_text(encoding="utf-8"))) for p in all_product_cards()]
+
+    def identities(p, fm):
+        return [p.stem, str(fm.get("name") or "")] + [
+            str(a) for a in (fm.get("aliases") or [])
+        ]
+
+    if spec:
+        key = spec.strip().lower()
+        exact = [(p, fm) for p, fm in entries if key in [x.lower() for x in identities(p, fm)]]
+        hits = exact or [
+            (p, fm) for p, fm in entries
+            if any(key in x.lower() for x in identities(p, fm))
+        ]
+        source = f"--product {spec}"
+    else:
+        stem = Path(csv_path).stem.lower()
+        hits = [(p, fm) for p, fm in entries if p.stem.lower() in stem]
+        if not hits:
+            hits = [(p, fm) for p, fm in entries
+                    if str(fm.get("name") or "").lower() in stem]
+        source = f"CSV 文件名 {Path(csv_path).name}"
+
+    if len(hits) == 1:
+        return hits[0]
+    if len(hits) > 1:
+        print(f"❌ {source} 命中多个产品卡，请用 --product 明确指定：")
+        for p, fm in hits:
+            print(f"   - {p.stem}（{fm.get('name') or ''}）")
+        sys.exit(1)
+    print(f"❌ {source} 未定位到产品卡。请显式传 --product <产品名/slug/别名>。")
+    print("   可用产品：")
+    for p, fm in entries:
+        print(f"   - {p.stem}（{fm.get('name') or ''}）")
+    sys.exit(1)
+
+
+def write_feishu_url(card_path, url):
+    """把新 URL 回写到产品卡：front matter feishu_url + 正文「飞书表格」段。"""
+    text = card_path.read_text(encoding="utf-8")
+    m = re.match(r"^---\s*\n(.*?)\n---\s*\n(.*)$", text, re.S)
+    if not m:
+        print(f"❌ 产品卡没有合法 front matter，无法回写 URL：{card_path}")
+        sys.exit(1)
+    fm_text, body = m.group(1), m.group(2)
+
+    if re.search(r"(?m)^feishu_url\s*:.*$", fm_text):
+        fm_text = re.sub(r"(?m)^feishu_url\s*:.*$", lambda _: f"feishu_url: {url}", fm_text, count=1)
+    else:
+        fm_text = fm_text.rstrip() + f"\nfeishu_url: {url}\n"
+
+    today = date.today().isoformat()
+    if re.search(r"(?m)^updated\s*:.*$", fm_text):
+        fm_text = re.sub(r"(?m)^updated\s*:.*$", lambda _: f"updated: {today}", fm_text, count=1)
+    else:
+        fm_text = fm_text.rstrip() + f"\nupdated: {today}\n"
+
+    section = f"## 飞书表格\n\n{url}\n"
+    if re.search(r"(?m)^## 飞书表格\s*$", body):
+        body = re.sub(r"(?ms)^## 飞书表格[^\n]*\n.*?(?=^## |\Z)",
+                      lambda _: section + "\n", body, count=1)
+    elif re.search(r"(?m)^## 备注\s*$", body):
+        body = re.sub(r"(?m)^## 备注\s*$", lambda _: section + "\n## 备注", body, count=1)
+    else:
+        body = body.rstrip() + "\n\n" + section
+
+    card_path.write_text(f"---\n{fm_text.rstrip()}\n---\n{body}", encoding="utf-8")
 
 
 def resolve_url(url):
@@ -168,24 +244,22 @@ def resolve_url(url):
     return base_token, table_id
 
 
-def ensure_target(args):
-    """确定 base_token/table_id：优先 --url，否则读状态文件。"""
-    url = args.url
-    if url:
-        base_token, table_id = resolve_url(url)
-        if args.dry_run:
-            print(f"✅ 已解析目标表格（dry-run 不更新 state/feishu.md）：base_token={base_token} table_id={table_id or '(URL 未带 table，需补)'}")
-        else:
-            write_state(base_token, table_id or "", url)
-            print(f"✅ 已解析并记录目标表格：base_token={base_token} table_id={table_id or '(URL 未带 table，需补)'}")
-        return base_token, table_id
-    st = read_state()
-    base_token = st.get("base_token")
-    table_id = st.get("table_id")
-    if not base_token:
-        print("❌ 未设置飞书上传目标。请先运行：")
-        print("   python scripts/upload_feishu.py <csv> --url <飞书表格URL>")
+def ensure_target(args, card_path, fm):
+    """确定 base_token/table_id：优先 --url，否则读产品卡 feishu_url。"""
+    url = (args.url or str(fm.get("feishu_url") or "")).strip()
+    if not url:
+        print(f"❌ 产品卡未记录飞书表格链接：{card_path}")
+        print("   请在该卡 front matter 写 feishu_url，或本次传 --url <飞书表格URL>（成功后回写卡片）。")
         sys.exit(1)
+    base_token, table_id = resolve_url(url)
+    if args.url:
+        if args.dry_run:
+            print(f"✅ 已解析 --url 目标（dry-run 不回写产品卡）：base_token={base_token} table_id={table_id or '(URL 未带 table，需补)'}")
+        else:
+            write_feishu_url(card_path, url)
+            print(f"✅ 已解析并回写产品卡 {card_path.name}：base_token={base_token} table_id={table_id or '(URL 未带 table，需补)'}")
+    else:
+        print(f"✅ 已按产品卡 {card_path.name} 的链接解析目标：base_token={base_token} table_id={table_id or '(URL 未带 table，需补)'}")
     return base_token, table_id
 
 
@@ -320,7 +394,8 @@ def read_csv(path):
 def main():
     ap = argparse.ArgumentParser(description="上传六列仿写 CSV 到飞书多维表格")
     ap.add_argument("csv_path")
-    ap.add_argument("--url", help="飞书多维表格 URL；提供则更新状态文件")
+    ap.add_argument("--product", help="目标产品名 / slug / 别名；缺省时从 CSV 文件名推断 slug")
+    ap.add_argument("--url", help="飞书多维表格 URL；提供则解析成功后回写对应产品卡")
     ap.add_argument(
         "--record-id", action="append", default=None, metavar="RID",
         help="按 record_id 精确写入（可重复，与 CSV 行一一对应）。"
@@ -329,10 +404,12 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="只预览匹配结果，不真正写飞书")
     args = ap.parse_args()
 
-    base_token, table_id = ensure_target(args)
+    card_path, fm = locate_product_card(args.product, args.csv_path)
+    print(f"🎯 目标产品卡：{card_path.relative_to(SKILL_ROOT)}（{fm.get('name') or card_path.stem}）")
+    base_token, table_id = ensure_target(args, card_path, fm)
     if not table_id:
-        print("❌ 未取得 table_id（URL 里没有 table 参数，或状态文件里为空）")
-        print("   请在 URL 中带上表格，或手动补全 state/feishu.md 的 table_id")
+        print("❌ 未取得 table_id（飞书链接里没有 table 参数）")
+        print("   请在 URL 中带上表格参数，或用 --url 传入完整链接")
         sys.exit(1)
 
     # 1) 列检查

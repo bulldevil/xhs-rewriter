@@ -390,6 +390,7 @@ def render_style(t: dict) -> str:
   .kv .row{{display:flex;font-size:13.5px;padding:3px 0;}}
   .kv .k{{width:88px;color:var(--muted);flex-shrink:0;}}
   .kv .v{{color:var(--ink);}}
+  .kv .v a{{color:var(--pink-deep);text-decoration:none;}}
   .price{{background:linear-gradient(135deg,var(--price-from),var(--price-to));border-radius:14px;padding:14px 16px;text-align:center;}}
   .price .num{{font-size:30px;font-weight:800;color:var(--pink-deep);}}
   .price .num small{{font-size:14px;}}
@@ -515,6 +516,7 @@ def build_html(slug: str, fm: dict, body: dict) -> str:
     # 系列定位
     combo = " × ".join(selling_points)
     kw = "｜".join(seo_keywords)
+    feishu_url = str(fm.get("feishu_url") or "").strip()
 
     foot_tags = " ".join(tags)
 
@@ -549,6 +551,10 @@ def build_html(slug: str, fm: dict, body: dict) -> str:
             rows.append(f'<div class="row"><span class="k">组合</span><span class="v">{esc(combo)}</span></div>')
         if kw:
             rows.append(f'<div class="row"><span class="k">关键词</span><span class="v">{esc(kw)}</span></div>')
+        if feishu_url:
+            href = html.escape(feishu_url, quote=True)
+            rows.append(f'<div class="row"><span class="k">飞书表</span>'
+                        f'<span class="v"><a href="{href}" target="_blank" rel="noopener">打开表格</a></span></div>')
         body_sections.append(
             f'<div class="sec"><h2>系列定位</h2><div class="kv">{"".join(rows)}</div></div>')
 
@@ -618,9 +624,14 @@ def build_index(products):
         category = fm.get("category") or ""
         price = fm.get("price") or ""
         theme_key = fm.get("theme") or detect_theme_key(fm, body) or DEFAULT_THEME
+        feishu_url = str(fm.get("feishu_url") or "").strip()
+        feishu_link = ""
+        if feishu_url:
+            href = html.escape(feishu_url, quote=True)
+            feishu_link = f'<span class="fb"><a href="{href}" target="_blank" rel="noopener">飞书表格</a></span>'
         items.append(
             f'<li><a href="{slug}.html">{esc(name)}</a>'
-            f'<span class="m">{esc(category)} · {esc(price)} · {esc(theme_key)}</span></li>'
+            f'<span class="m">{esc(category)} · {esc(price)} · {esc(theme_key)}</span>{feishu_link}</li>'
         )
     lis = "\n".join(f"      {x}" for x in items)
     return f"""<!DOCTYPE html>
@@ -639,6 +650,8 @@ def build_index(products):
   li{{background:#fff;border-radius:14px;box-shadow:0 4px 16px rgba(120,90,100,.08);margin-bottom:12px;}}
   a{{display:block;padding:16px 18px;text-decoration:none;color:#e878a0;font-size:16px;font-weight:600;}}
   li .m{{display:block;color:#9b8a93;font-size:12px;font-weight:400;padding:0 18px 14px;}}
+  li .fb{{display:block;padding:0 18px 14px;font-size:12px;}}
+  li .fb a{{color:#5c92bf;text-decoration:none;}}
 </style>
 </head>
 <body>

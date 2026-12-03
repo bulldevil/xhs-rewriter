@@ -1,7 +1,7 @@
 # 终检流程（phase2-check）
 
 触发：用户把人工修改过的六列 CSV 发回（"我改好了"/"检查这批"/直接附文件）。
-定位产品：从 CSV 文件名或 `output/batches.md` 找到对应批次与产品，加载产品卡；若有原批次 JSON，同时读取 `mode`、各行 `product_relation`、`task_keywords` 和 `task_overrides`，按当时口径终检。旧 JSON 若将 `mode` 记为 `cross-category`，按严格模式+跨品类关系处理。若与 `state/current.md` 不一致，提示一句即可，以批次溯源为准。
+定位产品：从 CSV 文件名或 `output/batches.md` 找到对应批次与产品，加载产品卡；若有原批次 JSON，同时读取 `mode`、各行 `product_relation`、`task_keywords` 和 `task_overrides`，按当时口径终检。旧 JSON 若将 `mode` 记为 `cross-category`，按严格模式+跨品类关系处理。终检按批次溯源定位产品，不依赖任何「当前产品」状态。
 
 核心原则：**人工修改优先**。用户已经改过的稿子，只修真正存在的问题，绝不为了"更高级"而大改。
 

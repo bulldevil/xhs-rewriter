@@ -9,11 +9,11 @@ seo_keywords: [桃花色, 粉嫩, 少女心, 韩系, 醋酸, 清透, 精致, 小
 tags: ["#宝藏抓夹", "#发饰推荐", "#鲨鱼夹", "#小众别致的发饰", "#抓夹", "#发饰", "#头饰", "#发夹发饰", "#发饰不重样", "#小众发夹"]
 audience: 少女心女生、喜欢粉嫩色系、喜欢韩系发饰、喜欢精致小物、喜欢小众发饰、发饰控、爱换发型换发饰的人、长发/厚发/发量多人群
 price: 12.9元起
+feishu_url: https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblcYKr0BPNA8cqK&view=vewrMHGGVT
 forbidden: []
 created: 2026-10-03
-updated: 2026-10-06
+updated: 2026-12-03
 ---
-
 # 桃花晕染9款发夹
 
 ## 一句话定位
@@ -91,8 +91,11 @@ updated: 2026-10-06
 
 无产品级补充（沿用全局严禁清单）。
 
-## 备注
+## 飞书表格
 
+https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblcYKr0BPNA8cqK&view=vewrMHGGVT
+
+## 备注
 - 整体关键词固定搭配：桃花色｜粉嫩｜少女心｜韩系｜醋酸｜清透｜精致｜小众｜初秋｜10r+
 - 造型共九款：一字、扇形、爱心、南瓜、月牙、波浪、蝴蝶结、拱桥、花朵
 - 新增三款造型：蝴蝶结款（甜系少女心）、拱桥款（简约利落、好夹发）、花朵款（浪漫精致、拍照出片）

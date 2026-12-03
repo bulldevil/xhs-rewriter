@@ -10,11 +10,11 @@ seo_keywords: [小狗帽, 护耳飞行帽, 一帽多戴, 耳朵可拆, 正反两
 tags: ["#宝藏帽子", "#小狗帽", "#护耳帽", "#飞行帽", "#雷锋帽", "#秋冬帽子推荐", "#显脸小帽子", "#大头围帽子", "#冬季保暖", "#骑车防风帽"]
 audience: 怕冷星人、冬季骑车通勤党、东北新疆看雪旅游、大头围方圆脸想显脸小的女生、眼镜党容易卡镜腿、韩系软萌减龄穿搭女生、滑雪爱好者户外运动女生、懒得洗头素颜出门的早八人
 price: 30r+（三十出头）
+feishu_url: https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblBpHFvjLhx2YCk&view=vewrMHGGVT
 forbidden: []
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-03
 ---
-
 # 小狗可拆卸护耳飞行帽
 
 ## 一句话定位
@@ -107,8 +107,11 @@ updated: 2026-11-30
 - 固定 tag 块与固定落格逐字保留，不增不减
 - 仿写四列禁用第一人称与买家口吻（"我/我们/买了/入手/下单"等），对标锚点列除外
 
-## 备注
+## 飞书表格
 
+https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblBpHFvjLhx2YCk&view=vewrMHGGVT
+
+## 备注
 标题关键词库（供仿写选题参考）：
 
 - 核心视觉：小狗帽、大耳狗、立体小狗鼻、撞色大耳朵、圆头圆脑、头包脸、毛茸茸、皮粉色、奶咖色、高级黑

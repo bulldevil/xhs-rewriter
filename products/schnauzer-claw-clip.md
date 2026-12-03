@@ -9,11 +9,11 @@ seo_keywords: [雪纳瑞, 高定版, 原创抓夹, 精工版, 通透质感, 强�
 tags: ["#雪纳瑞抓夹", "#高定版抓夹", "#原创发饰", "#精工抓夹", "#鲨鱼夹", "#高颅顶神器", "#多发量抓夹", "#复古韩系发饰", "#平价高质发饰", "#拒绝溢价"]
 audience: 原创设计党、拒绝溢价党、发量多/粗硬发质姐妹、扁平后脑勺/塌头顶人群、韩系复古穿搭爱好者、送礼/闺蜜礼物需求者、学生党、发饰控
 price: 10r+
+feishu_url: https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblQmdXU3SKTser9&view=vewrMHGGVT
 forbidden: []
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-12-03
 ---
-
 # 高定版雪纳瑞抓夹
 
 ## 一句话定位
@@ -101,8 +101,11 @@ updated: 2026-09-26
 
 无产品级补充（沿用全局严禁清单）。
 
-## 备注
+## 飞书表格
 
+https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblQmdXU3SKTser9&view=vewrMHGGVT
+
+## 备注
 - 整体关键词固定搭配：雪纳瑞｜高定版｜原创抓夹｜精工版｜通透质感｜强抓力｜高颅顶｜复古韩系｜10r+｜拒绝溢价
 - 颜色：亮面深棕 / 透豹纹（低饱和复古色，黄皮友好）
 - 尺寸：13cm 大号版型

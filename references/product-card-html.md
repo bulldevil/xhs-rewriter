@@ -37,7 +37,9 @@ python scripts/build_product_html.py --index     # 只同步 index.html
 | **价格价值** `.num` | `price` | 拆 `¥`/数值/「起」「包邮」后缀；`9r`/`10r+` 原样保留 |
 | **价格价值** 说明行 | `⑤ 价格价值表达` | 前 3 条用 ` · ` 连接 |
 | **系列定位** `.kv` | `selling_points` + `seo_keywords` | 组合 = ` × ` 连接；关键词 = `｜` 连接 |
+| **系列定位** `.kv` 飞书表行 | `feishu_url` | 非空时渲染「飞书表 → 打开表格」链接；空则整行不渲染 |
 | `.foot .tags` | `tags` | 空格连接（即固定 Tag 块） |
+| `index.html` 每卡入口 | 各卡 `feishu_url` | 非空时附「飞书表格」链接 |
 | `.foot .link` | 固定结尾落格 | 统一 `— 👇👇👇 点击商品 👇👇👇 —` |
 | `.note` | 生成器 | `由 xhs-rewriter 产品库自动生成 · 产品卡 {slug} · 主题 {theme}` |
 
