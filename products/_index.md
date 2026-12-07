@@ -6,7 +6,7 @@
 | 产品 | slug | 品类 | 一句话定位 | 固定tag数 | 飞书表 | 更新于 |
 |---|---|---|---|---|---|---|
 | 高定版雪纳瑞抓夹 | schnauzer-claw-clip | 发饰/抓夹 | 原创雪纳瑞IP×精工质感×强抓力，10r+平价解决颜值+功能+情绪三重需求 | 10 | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblQmdXU3SKTser9&view=vewrMHGGVT) | 2026-09-26 |
-| 尼泊尔手绘鲜花挂历 | nepal-handpainted-flower-calendar | 家居软装/装饰画/日历 | 尼泊尔手工插画×14cm×70cm极窄版型，挂历+装饰画二合一，9r搞定整面墙氛围感 | 10 | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tbl2L81SQMkmo2JH&view=vewrMHGGVT) | 2026-09-27 |
+| 尼泊尔手绘鲜花挂历 | nepal-handpainted-flower-calendar | 家居软装/装饰画/日历 | 尼泊尔手工插画×14cm×70cm极窄版型，挂历+装饰画二合一，8r搞定整面墙氛围感 | 10 | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tbl2L81SQMkmo2JH&view=vewrMHGGVT) | 2026-12-07 |
 | 动物手绘台历 | animal-handpainted-calendar | 日历/桌面装饰/家居软装 | 动物手绘插画×尼泊尔风×每月不同动物主题，台历挂历两用、16个月，10r+搞定治愈系桌面氛围感 | 10 | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblviLIAgSDPoHsX&view=vewrMHGGVT) | 2026-09-30 |
 | 桃花晕染9款发夹 | peach-blossom-dye-hair-clips | 发饰/发夹 | 桃花晕染色×九款造型×醋酸质感×10r+，一套解决不同少女心审美 | 10 | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblcYKr0BPNA8cqK&view=vewrMHGGVT) | 2026-10-06 |
 | 动物毛绒抱枕 | animal-plush-pillow | 家居软装/毛绒玩偶/抱枕 | 原创治愈系动物毛绒抱枕×软糯短毛绒×饱满填充×小众造型×20r+，一个兼顾玩偶+抱枕+靠枕+软装 | 10 | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblDXBnR17fyygGE&view=vewrMHGGVT) | 2026-10-06 |
