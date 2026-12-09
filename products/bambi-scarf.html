@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>产品卡 · 小鹿斑比围巾</title>
+<style>
+  :root{
+    --pink:#c9a06a; --pink-deep:#a9783f; --pink-light:#f7efe2;
+    --green:#9fbfa0; --ink:#3e342f; --muted:#9c8d80; --line:#eadfd0;
+    --head-from:#f0e2cf; --head-to:#e7efe4;
+    --price-from:#f6ead6; --price-to:#faf3e8;
+    --foot:#3e342f; --foot-ink:#f1e8df; --foot-accent:#e6c99a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:"PingFang SC","Microsoft YaHei",-apple-system,sans-serif;background:#fdf8f9;color:var(--ink);line-height:1.7;}
+  .wrap{max-width:760px;margin:0 auto;padding:32px 20px 60px;}
+  .card{background:#fff;border-radius:20px;box-shadow:0 8px 30px rgba(120,90,100,.12);overflow:hidden;}
+  .head{background:linear-gradient(135deg,var(--head-from) 0%,var(--head-to) 100%);padding:28px 28px 22px;text-align:center;}
+  .tagline{display:inline-block;background:#fff;color:var(--pink-deep);font-size:12px;padding:4px 12px;border-radius:20px;letter-spacing:1px;margin-bottom:10px;}
+  .head h1{font-size:26px;letter-spacing:2px;color:var(--ink);}
+  .head .sub{color:var(--muted);font-size:13px;margin-top:6px;}
+  .status{margin-top:14px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;}
+  .pill{font-size:11px;padding:3px 10px;border-radius:14px;background:#fff;border:1px solid var(--line);color:var(--muted);}
+  .pill.hot{background:var(--pink-light);border-color:var(--pink);color:var(--pink-deep);font-weight:600;}
+  .body{padding:26px 28px;}
+  .sec{margin-bottom:26px;}
+  .sec h2{font-size:15px;color:var(--pink-deep);letter-spacing:1px;margin-bottom:12px;display:flex;align-items:center;gap:8px;}
+  .sec h2::before{content:"";width:4px;height:16px;background:linear-gradient(var(--pink),var(--green));border-radius:2px;}
+  .grid{display:flex;flex-wrap:wrap;gap:8px;}
+  .tag{background:var(--pink-light);color:var(--pink-deep);font-size:12.5px;padding:5px 12px;border-radius:16px;}
+  .tag.g{background:#eef7f2;color:#4f9a7d;}
+  ul.clean{list-style:none;}
+  ul.clean li{font-size:13.5px;padding:5px 0 5px 20px;position:relative;color:var(--ink);}
+  ul.clean li::before{content:"·";position:absolute;left:4px;color:var(--pink-deep);font-weight:bold;}
+  .kv{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fffdfd;}
+  .kv .row{display:flex;font-size:13.5px;padding:3px 0;}
+  .kv .k{width:88px;color:var(--muted);flex-shrink:0;}
+  .kv .v{color:var(--ink);}
+  .kv .v a{color:var(--pink-deep);text-decoration:none;}
+  .price{background:linear-gradient(135deg,var(--price-from),var(--price-to));border-radius:14px;padding:14px 16px;text-align:center;}
+  .price .num{font-size:30px;font-weight:800;color:var(--pink-deep);}
+  .price .num small{font-size:14px;}
+  .foot{background:var(--foot);color:var(--foot-ink);padding:18px 24px;font-size:12.5px;text-align:center;line-height:1.9;}
+  .foot .tags{color:var(--foot-accent);margin-bottom:4px;}
+  .foot .link{color:#fff;font-weight:700;letter-spacing:1px;}
+  .note{font-size:12px;color:var(--muted);text-align:center;margin-top:14px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="head">
+      <span class="tagline">新品 · 配饰</span>
+      <h1>小鹿斑比围巾</h1>
+      <div class="sub">一条承包秋冬氛围与高质价比的王牌单品</div>
+      <div class="status">
+        <span class="pill hot">状态：新建</span>
+        <span class="pill">30+r</span>
+        <span class="pill">配饰/围巾/围脖</span>
+      </div>
+    </div>
+
+    <div class="body">
+      <div class="sec"><h2>产品核心价值</h2><div class="grid"><span class="tag">独家水洗渐变晕染工艺</span><span class="tag">深浅咖色焦糖棕自然过渡</span><span class="tag">错落奶白色鹿斑点缀</span><span class="tag">靠脸一圈调浅素颜衬气色</span><span class="tag">仿羊绒细密微绒面料</span><span class="tag">软糯亲肤敏感肌不扎不痒</span><span class="tag">抗起球不塌扁</span><span class="tag">轻盈垂坠不压肩显脸小</span><span class="tag g">加大加宽围巾披肩两用</span><span class="tag">可解锁裹头造型</span><span class="tag g">30+r源头直发质价比</span><span class="tag g">拒绝礼盒包装溢价</span></div></div>
+      <div class="sec"><h2>人群关键词</h2><div class="grid"><span class="tag">秋冬黑白灰基础款大衣穿搭者</span><span class="tag">追求松弛感的韩系日杂美拉德姐妹</span><span class="tag">黄黑皮怕棕色显暗沉的女生</span><span class="tag">皮肤敏感一戴粗毛线就发痒</span><span class="tag">圣诞初雪氛围感写真约会党与学生党</span><span class="tag">反感包装溢价的务实派买家</span></div><div class="grid" style="margin-top:8px;"><span class="tag g">复古美拉德</span><span class="tag g">Bambi Core小鹿系美学</span><span class="tag g">日系电影女主感</span><span class="tag g">韩系慵懒松弛感</span><span class="tag g">森林童话浪漫</span><span class="tag g">温柔减龄但不幼稚</span><span class="tag g">老钱风低调贵气</span></div></div>
+      <div class="sec"><h2>场景关键词</h2><div class="grid"><span class="tag">26秋冬流行趋势</span><span class="tag">初雪穿搭</span><span class="tag">12月深冬/寒冬</span><span class="tag">圣诞节限定/圣诞氛围组</span><span class="tag">跨年出游</span><span class="tag">早八赶时间通勤</span><span class="tag">地铁随手拍</span><span class="tag">出门喝热咖啡</span><span class="tag">圣诞约会/逛圣诞集市</span><span class="tag">雪地旅行拍照</span><span class="tag">探店凹造型</span><span class="tag">绕两圈视觉显脸小</span><span class="tag">脖子暖呼呼不灌风</span><span class="tag">轻盈不压肩不显臃肿</span><span class="tag">素颜出门提气色</span><span class="tag">随手一搭不用费心研究系法</span></div><div class="grid" style="margin-top:8px;"><span class="tag g">黑色大衣</span><span class="tag g">奶白色/燕麦色毛衣</span><span class="tag g">深咖色大衣/羊羔毛外套</span></div></div>
+      <div class="sec"><h2>情绪价值关键词</h2><ul class="clean"><li>熬大夜改版了 6～8 次才磨出的小鹿棕，刚火就被同行照搬主图抄袭 · 颜色能调、斑点晕染的灵魂和软糯手感抄不走，甚至升级到了 2.0 加厚版 · 坚持不出礼盒款，不想让姐妹们多花冤枉钱买拆完就扔的空盒子</li><li>地铁上瞥见别人戴着它，氛围感直接戳中，戴一次被闺蜜夸三天 · 冬天不该只有沉闷的黑白灰，把半张脸埋进软乎乎的小鹿围巾里，连冷风都变得温柔 · 把圣诞节的浪漫和森林童话感提前围在脖子上</li></ul></div>
+      <div class="sec"><h2>价格价值</h2><div class="price"><div class="num">30+r</div><div style="color:var(--muted);font-size:12.5px;margin-top:4px;">30+r 就能拿下改版 8 次的 2.0 升级原版小鹿围巾 · 别花更高的价格去买模仿的次品，三十出头源头直发性价比拉满 · 省去花里胡哨的礼盒包装费，花出去的每一分钱都实打实落在仿羊绒手感和晕染工艺上</div></div></div>
+      <div class="sec"><h2>系列定位</h2><div class="kv"><div class="row"><span class="k">组合</span><span class="v">独家水洗渐变晕染工艺 × 深浅咖色焦糖棕自然过渡 × 错落奶白色鹿斑点缀 × 靠脸一圈调浅素颜衬气色 × 仿羊绒细密微绒面料 × 软糯亲肤敏感肌不扎不痒 × 抗起球不塌扁 × 轻盈垂坠不压肩显脸小 × 加大加宽围巾披肩两用 × 可解锁裹头造型 × 30+r源头直发质价比 × 拒绝礼盒包装溢价</span></div><div class="row"><span class="k">关键词</span><span class="v">小鹿斑比围巾｜焦糖棕渐变｜水洗自然晕染｜软糯仿羊绒｜围巾披肩两用｜显脸小不臃肿｜圣诞氛围感｜搭黑色大衣神器｜30+r</span></div></div></div>
+    </div>
+
+    <div class="foot">
+      <div class="tags">#小鹿斑比围巾 #秋冬围巾 #围巾推荐 #围巾披肩 #圣诞氛围感穿搭 #美拉德穿搭 #软软又暖暖 #平价好物分享 #显脸小围巾 #大衣搭配 #小鹿斑比 #小鹿围巾 #Bambicore #围巾 #围巾穿搭 #围巾分享 #氛围感穿搭 #围巾穿出高级感 #质感穿搭 #冬天的氛围感是围巾给的 #秋冬穿搭 #秋冬配饰 #圣诞穿搭 #初雪穿搭 #小红书市集年终市集</div>
+      <div class="link">— 👇👇👇 点击商品 👇👇👇 —</div>
+    </div>
+  </div>
+  <div class="note">由 xhs-rewriter 产品库自动生成 · 产品卡 bambi-scarf · 主题 brown</div>
+</div>
+</body>
+</html>
