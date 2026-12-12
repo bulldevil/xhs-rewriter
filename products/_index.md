@@ -16,3 +16,4 @@
 | 圣诞小雪人豆袋玩偶 | christmas-snowman-plush-doll | 毛绒玩偶/包包挂件/圣诞礼物 | 原创灵气雪人×柔软长毛＋豆袋压感×可挂可摆多穿搭×15r+，一只兼顾治愈颜值与解压手感的冬日随身小可爱 | 10 | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblIl4SgcQtzJNjt&view=vewrMHGGVT) | 2026-12-02 |
 | 手绘迷你小台历（小狗/小羊双款） | mini-desktop-calendar | 日历/桌面装饰/家居软装 | 手绘插画一个月一页×8.2×6cm掌心迷你×活页卡扣可换芯×小狗/小羊双款封面，送礼自用办公三合一，标题6r/内文6.9r | 23（每次随机选10） | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblweFdMyKzUAv8H&view=vewrMHGGVT) | 2026-12-06 |
 | 小鹿斑比围巾 | bambi-scarf | 配饰/围巾/围脖 | 独家水洗小鹿斑比晕染×软糯仿羊绒微绒×加大加宽围巾披肩两用×拒绝包装溢价×30+r，一条承包秋冬氛围与高质价比的王牌单品 | 25（每次随机选10） | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tbl5sXG2xhVwY9OC&view=vewrMHGGVT) | 2026-12-08 |
+| 费尔岛针织帽 | fair-isle-knit-hat | 配饰/帽子/针织帽 | 羊毛混纺锁温×加宽高颅顶显脸小×拳头大毛球出片神器×北欧复古费尔岛，一顶兼具保暖与上镜颜值的冬季氛围感神帽 | 20 |  | 2026-12-12 |
