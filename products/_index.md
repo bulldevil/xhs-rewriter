@@ -18,3 +18,4 @@
 | 小鹿斑比围巾 | bambi-scarf | 配饰/围巾/围脖 | 独家水洗小鹿斑比晕染×软糯仿羊绒微绒×加大加宽围巾披肩两用×拒绝包装溢价×30+r，一条承包秋冬氛围与高质价比的王牌单品 | 25（每次随机选10） | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tbl5sXG2xhVwY9OC&view=vewrMHGGVT) | 2026-12-08 |
 | 费尔岛针织帽 | fair-isle-knit-hat | 配饰/帽子/针织帽 | 羊毛混纺锁温×加宽高颅顶显脸小×拳头大毛球出片神器×北欧复古费尔岛，30多价位一顶兼具保暖与上镜颜值的冬季氛围感神帽 | 20（每次随机选10） | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tbl5TGt5nghWdjiG&view=vewrMHGGVT) | 2026-12-13 |
 | 小鹿围巾 | xiaolu-deer-scarf | 配饰/围巾/围脖 | 水洗小鹿斑比晕染×仿羊绒微绒×围巾披肩两用×拒绝包装溢价×30+r，改版6至8次的反抄袭升级款秋冬围脖 | 10 | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tbl5sXG2xhVwY9OC&view=vewrMHGGVT) | 2026-12-11 |
+| 卡通撕页日历（365天猫狗一日一撕） | cartoon-tear-off-calendar | 日历/桌面装饰/创意文创 | 365天猫狗不重样×打工人嘴替文案×可撕手账素材×10+元高颜值礼盒，年轻人2027年的桌面治愈盲盒 | 20 | [表格](https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=tblcOtahICsfiHmo&view=vewrMHGGVT) | 2026-12-20 |
