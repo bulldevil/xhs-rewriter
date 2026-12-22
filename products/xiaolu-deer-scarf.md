@@ -1,4 +1,5 @@
 ---
+
 name: 小鹿围巾
 slug: xiaolu-deer-scarf
 aliases: [小鹿围巾, 小鹿斑比围巾, 小鹿斑比, 小鹿围脖, 016_小鹿围巾]
@@ -14,7 +15,9 @@ feishu_url: https://z5czmjy4ju.feishu.cn/base/ARlXbshM3ad9sqsECaKcwND9nDe?table=
 forbidden: [禁止编造试用体验与绝对化功效, 价格以卡片30+r为准不得擅改, 不得把仿款盗版当自家产品宣传, 不虚构销量与稀缺性]
 created: 2026-12-11
 updated: 2026-12-11
+
 ---
+
 # 小鹿围巾
 
 ## 一句话定位
@@ -76,7 +79,7 @@ updated: 2026-12-11
 
 ```
 ·
-—👇👇👇点击链接👇👇👇—
+—👇👇👇点击商品👇👇—
 ```
 
 ## 飞书表格
