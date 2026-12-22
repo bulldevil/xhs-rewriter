@@ -1,0 +1,10 @@
+# 飞书实时拉取的中间产物（每次运行实时生成，勿提交）
+*.ndjson
+*.manifest.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# skill 安装元数据（管理器生成，非仓库内容）
+_user_meta.json
